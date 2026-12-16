@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shravani | My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="header">
+
+        <a href="#home" class="logo">MyPortfolio</a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+
+            <h1>Hello, I'm <span>Shravani</span></h1>
+
+            <h2>Aspiring Full Stack Developer</h2>
+
+            <p>
+                I am learning web development and building
+                creative websites using HTML, CSS and
+                JavaScript.
+            </p>
+
+            <a href="#projects" class="btn">
+                View My Projects
+            </a>
+
+        </div>
+
+        <div class="home-image">
+
+            <img src="photo.jpg.jpeg"
+                 alt="Shravani's profile photograph">
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section about" id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <p>
+            I am a BCA student interested in technology
+            and software development. My goal is to become
+            a Full Stack Developer.
+
+            I enjoy learning programming, exploring new
+            technologies and creating useful websites.
+        </p>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills" id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Webpage Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Website Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Website Functionality</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Web Design</h3>
+                <p>Responsive Layouts</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects" id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A personal website to showcase my
+                    profile, skills and projects.
+                </p>
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <h3>College Website</h3>
+                <p>
+                    A simple website containing college
+                    information and details.
+                </p>
+                <span>HTML | CSS</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Registration Form</h3>
+                <p>
+                    A student registration form with
+                    input fields and validation.
+                </p>
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact" id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <form id="contactForm">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Your Name"
+                   required>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Your Email"
+                   required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      rows="5"
+                      required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+            <p id="formStatus" role="status"
+               aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © <span id="year"></span>
+            Shravani | All Rights Reserved
+        </p>
+
+    </footer>
+   <script src="script.js"></script>
+
+</body>
+</html>
